@@ -4,8 +4,8 @@ title: 👨‍💻 Recent Work
 
 #### 💻 Check out what I'm currently working on
 
-- [DannyvdSluijs/AoC-2026](https://github.com/DannyvdSluijs/AoC-2026) (3 days ago)
-- [myparcelnl/developer](https://github.com/myparcelnl/developer) (3 days ago)
+- [DannyvdSluijs/AoC-2026](https://github.com/DannyvdSluijs/AoC-2026) (4 days ago)
+- [myparcelnl/developer](https://github.com/myparcelnl/developer) (4 days ago)
 - [jsonrainbow/json-schema](https://github.com/jsonrainbow/json-schema) (3 weeks ago)
 - [DannyvdSluijs/ExactOnlineRestApiReference](https://github.com/DannyvdSluijs/ExactOnlineRestApiReference) (3 weeks ago)
 - [bowtie-json-schema/php-justinrainbow-json-schema](https://github.com/bowtie-json-schema/php-justinrainbow-json-schema) (1 month ago)
@@ -17,8 +17,8 @@ title: 👨‍💻 Recent Work
 
 #### 🔨 My recent Pull Requests
 
-- [docs(api-reference): add spring, via tim and dhl freight to the carrier ids](https://github.com/myparcelnl/developer/pull/324) on [myparcelnl/developer](https://github.com/myparcelnl/developer) (4 days ago)
-- [docs(backoffice): add the instabee contract activation page](https://github.com/myparcelnl/developer/pull/323) on [myparcelnl/developer](https://github.com/myparcelnl/developer) (4 days ago)
+- [docs(api-reference): add spring, via tim and dhl freight to the carrier ids](https://github.com/myparcelnl/developer/pull/324) on [myparcelnl/developer](https://github.com/myparcelnl/developer) (5 days ago)
+- [docs(backoffice): add the instabee contract activation page](https://github.com/myparcelnl/developer/pull/323) on [myparcelnl/developer](https://github.com/myparcelnl/developer) (5 days ago)
 - [fix: Pin latest json test suite commit to run against official test suite](https://github.com/jsonrainbow/json-schema/pull/1010) on [jsonrainbow/json-schema](https://github.com/jsonrainbow/json-schema) (3 weeks ago)
 - [fix: Throw a clear exception when idn-hostname validation lacks ext-intl](https://github.com/jsonrainbow/json-schema/pull/1009) on [jsonrainbow/json-schema](https://github.com/jsonrainbow/json-schema) (1 month ago)
 - [build: Install intl extension in the harness image](https://github.com/bowtie-json-schema/php-justinrainbow-json-schema/pull/44) on [bowtie-json-schema/php-justinrainbow-json-schema](https://github.com/bowtie-json-schema/php-justinrainbow-json-schema) (1 month ago)
@@ -37,8 +37,8 @@ title: 👨‍💻 Recent Work
 #### 🔭 Latest releases I've contributed to
 
 - [picqer/exact-php-client](https://github.com/picqer/exact-php-client) - [v4.11.0](https://github.com/picqer/exact-php-client/releases/tag/v4.11.0) (1 week ago)
-- [jsonrainbow/json-schema](https://github.com/jsonrainbow/json-schema) - [6.16.0](https://github.com/jsonrainbow/json-schema/releases/tag/6.16.0) (4 weeks ago)
-- [bowtie-json-schema/php-justinrainbow-json-schema](https://github.com/bowtie-json-schema/php-justinrainbow-json-schema) - [harness-release-6.15.1.0](https://github.com/bowtie-json-schema/php-justinrainbow-json-schema/releases/tag/harness-release-6.15.1.0) (4 weeks ago)
+- [jsonrainbow/json-schema](https://github.com/jsonrainbow/json-schema) - [6.16.0](https://github.com/jsonrainbow/json-schema/releases/tag/6.16.0) (1 month ago)
+- [bowtie-json-schema/php-justinrainbow-json-schema](https://github.com/bowtie-json-schema/php-justinrainbow-json-schema) - [harness-release-6.15.1.0](https://github.com/bowtie-json-schema/php-justinrainbow-json-schema/releases/tag/harness-release-6.15.1.0) (1 month ago)
 - [bowtie-json-schema/bowtie](https://github.com/bowtie-json-schema/bowtie) - [v2026.11.4](https://github.com/bowtie-json-schema/bowtie/releases/tag/v2026.11.4) (1 month ago)
 - [DannyvdSluijs/changelog-actions](https://github.com/DannyvdSluijs/changelog-actions) - [v1.0.0](https://github.com/DannyvdSluijs/changelog-actions/releases/tag/v1.0.0) (1 month ago)
 - [JsonMapper/JsonMapper](https://github.com/JsonMapper/JsonMapper) - [2.27.0](https://github.com/JsonMapper/JsonMapper/releases/tag/2.27.0) (2 months ago)
